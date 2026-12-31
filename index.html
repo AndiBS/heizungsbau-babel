@@ -194,6 +194,30 @@ nav a:hover::after{width:100%}
 .ref-grid-4 .ref-body h3{font-size:1rem;margin-bottom:4px}
 .ref-grid-4 .ref-body p{font-size:.86rem}
 
+/* Projekt im Fokus */
+.fokus{margin-bottom:110px}
+.fokus-top{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-bottom:20px}
+.fokus-img{display:block;border-radius:var(--radius);overflow:hidden;cursor:zoom-in}
+.fokus-img picture{display:block;width:100%;height:100%}
+.fokus-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.fokus-img:hover img{transform:scale(1.04)}
+.fokus-img:focus-visible,.lb button:focus-visible{outline:3px solid var(--kupfer);outline-offset:3px}
+.fokus-main{aspect-ratio:4/5}
+.fokus-list{list-style:none;margin:30px 0 36px;border-top:1px solid var(--linie)}
+.fokus-list li{padding:16px 0;border-bottom:1px solid var(--linie)}
+.fokus-list b{display:block;font-family:'Manrope',sans-serif;color:var(--marine)}
+.fokus-list span{font-size:.95rem;color:var(--text-soft)}
+.fokus-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.fokus-grid .fokus-img{grid-column:span 3;aspect-ratio:3/4}
+.fokus-grid .fokus-img:nth-child(-n+3){grid-column:span 4;aspect-ratio:4/5}
+.lb{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:rgba(19,31,56,.95)}
+.lb[open]{display:flex;align-items:center;justify-content:center}
+.lb img{max-width:calc(100vw - 32px);max-height:calc(100vh - 150px);width:auto;height:auto;border-radius:12px}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:var(--marine-dark);color:#fff;font-size:1.3rem;line-height:1;cursor:pointer}
+.lb-close{top:14px;right:16px}
+.lb-prev{bottom:14px;left:calc(50% - 58px)}
+.lb-next{bottom:14px;right:calc(50% - 58px)}
+
 /* Stimmen */
 .quotes-sec{background:var(--grau)}
 .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -278,6 +302,11 @@ footer a:hover{color:var(--kupfer-hell)}
   .cards,.ref-grid,.quotes{grid-template-columns:1fr}
   .ref-grid-4{grid-template-columns:1fr 1fr;gap:14px}
   .ref-grid-4 .ref-wide{grid-column:span 2}
+  .fokus{margin-bottom:72px}
+  .fokus-top{grid-template-columns:1fr;gap:32px;margin-bottom:32px}
+  .fokus-grid{gap:14px}
+  .fokus-grid .fokus-img,.fokus-grid .fokus-img:nth-child(-n+3){grid-column:span 6;aspect-ratio:3/4}
+  .fokus-grid .fokus-img:first-child{grid-column:span 12;aspect-ratio:1/1}
   .blog-list{grid-template-columns:1fr}
   .blog-card{grid-template-columns:1fr}
   .blog-card picture{aspect-ratio:16/8;min-height:0}
@@ -462,6 +491,31 @@ footer a:hover{color:var(--kupfer-hell)}
 
 <section class="refs" id="referenzen">
   <div class="wrap">
+    <article class="fokus" id="badumbau-gold">
+      <div class="fokus-top">
+        <a class="fokus-img fokus-main reveal" href="images/projekt-badumbau-gold-armatur-detail.jpg" data-lb><picture><source srcset="images/projekt-badumbau-gold-armatur-detail.webp" type="image/webp"><img src="images/projekt-badumbau-gold-armatur-detail.jpg" alt="Wandarmatur in gebürstetem Gold mit geschwungenem Auslauf über einem Waschtisch aus hellem Stein" loading="lazy" width="900" height="1200"></picture></a>
+        <div class="fokus-text">
+          <span class="kicker reveal">Projekt im Fokus</span>
+          <h2 class="reveal">Badumbau mit Armaturen in gebürstetem Gold.</h2>
+          <p class="lead reveal d1">Heller Stein, ruhige Wände und Armaturen, die warm schimmern statt zu glänzen. Hier passt jedes Detail zum nächsten.</p>
+          <ul class="fokus-list reveal d2">
+            <li><b>Armatur aus der Wand</b><span>Auslauf und Bediengriff sitzen direkt an der Wand. Der Waschtisch bleibt frei und lässt sich leicht sauber halten.</span></li>
+            <li><b>Ein Farbton bis ins Detail</b><span>Auch Ablauf, Drückerplatte und Papierhalter sind goldfarben.</span></li>
+            <li><b>WC an der Wand</b><span>Der Boden darunter bleibt frei. Das wirkt großzügig und macht das Putzen einfach.</span></li>
+          </ul>
+          <a class="btn btn-primary reveal d3" href="#kontakt">Badprojekt besprechen <span class="arr">→</span></a>
+        </div>
+      </div>
+      <div class="fokus-grid">
+        <a class="fokus-img reveal" href="images/projekt-badumbau-gold-waschtisch-front.jpg" data-lb><picture><source srcset="images/projekt-badumbau-gold-waschtisch-front.webp" type="image/webp"><img src="images/projekt-badumbau-gold-waschtisch-front.jpg" alt="Waschtisch aus hellem Stein mit goldener Wandarmatur, Ablage mit Handtüchern und rustikalem Holzhocker" loading="lazy" width="900" height="1200"></picture></a>
+        <a class="fokus-img reveal" href="images/projekt-badumbau-gold-waschbecken-ablauf.jpg" data-lb><picture><source srcset="images/projekt-badumbau-gold-waschbecken-ablauf.webp" type="image/webp"><img src="images/projekt-badumbau-gold-waschbecken-ablauf.jpg" alt="Steinwaschbecken mit goldfarben eingefasstem Ablauf, Wandarmatur und Hortensie in einer Vase" loading="lazy" width="900" height="1200"></picture></a>
+        <a class="fokus-img reveal" href="images/projekt-badumbau-gold-wc-raum.jpg" data-lb><picture><source srcset="images/projekt-badumbau-gold-wc-raum.webp" type="image/webp"><img src="images/projekt-badumbau-gold-wc-raum.jpg" alt="WC-Bereich mit wandhängendem WC, goldfarbener Drückerplatte und dunklem Einbauschrank" loading="lazy" width="900" height="1200"></picture></a>
+        <a class="fokus-img reveal" href="images/projekt-badumbau-gold-wc-drueckerplatte.jpg" data-lb><picture><source srcset="images/projekt-badumbau-gold-wc-drueckerplatte.webp" type="image/webp"><img src="images/projekt-badumbau-gold-wc-drueckerplatte.jpg" alt="Wandhängendes WC mit Drückerplatte und Papierhalter in gebürstetem Gold" loading="lazy" width="900" height="1200"></picture></a>
+        <a class="fokus-img reveal" href="images/projekt-badumbau-gold-armatur-waschtisch.jpg" data-lb><picture><source srcset="images/projekt-badumbau-gold-armatur-waschtisch.webp" type="image/webp"><img src="images/projekt-badumbau-gold-armatur-waschtisch.jpg" alt="Goldene Wandarmatur mit Einhandbedienung, darunter das Steinbecken mit seitlicher Ablage" loading="lazy" width="900" height="1200"></picture></a>
+        <a class="fokus-img reveal" href="images/projekt-badumbau-gold-raumblick.jpg" data-lb><picture><source srcset="images/projekt-badumbau-gold-raumblick.webp" type="image/webp"><img src="images/projekt-badumbau-gold-raumblick.jpg" alt="Blick durch die Tür auf Waschtisch, ovalen Spiegel und Kugelleuchten" loading="lazy" width="900" height="1200"></picture></a>
+        <a class="fokus-img reveal" href="images/projekt-badumbau-gold-waschtisch-ablage.jpg" data-lb><picture><source srcset="images/projekt-badumbau-gold-waschtisch-ablage.webp" type="image/webp"><img src="images/projekt-badumbau-gold-waschtisch-ablage.jpg" alt="Waschtisch aus hellem Stein mit passender Ablage, Handtüchern und Boden in Terrazzo-Optik" loading="lazy" width="883" height="1200"></picture></a>
+      </div>
+    </article>
     <div class="sec-head">
       <div>
         <span class="kicker reveal">Kleinigkeiten</span>
@@ -688,6 +742,13 @@ footer a:hover{color:var(--kupfer-hell)}
 }
 </script>
 
+<dialog class="lb" id="lb" aria-label="Projektbild groß">
+  <img alt="">
+  <button class="lb-close" type="button" aria-label="Schließen">✕</button>
+  <button class="lb-prev" type="button" aria-label="Vorheriges Bild">‹</button>
+  <button class="lb-next" type="button" aria-label="Nächstes Bild">›</button>
+</dialog>
+
 <script>
 // Header-Zustand
 const header = document.getElementById('header');
@@ -712,6 +773,31 @@ const io = new IntersectionObserver(entries => {
 }, {threshold: .18, rootMargin: '0px 0px -40px 0px'});
 document.querySelectorAll('.reveal,.reveal-l,.reveal-r').forEach(el => io.observe(el));
 
+
+// Projektbilder groß ansehen
+(() => {
+  const links = [...document.querySelectorAll('a[data-lb]')], lb = document.getElementById('lb');
+  if (!links.length || !lb.showModal) return;
+  const img = lb.querySelector('img');
+  let i = 0;
+  const show = n => {
+    i = (n + links.length) % links.length;
+    img.src = links[i].href;
+    img.alt = links[i].querySelector('img').alt;
+  };
+  links.forEach((a, n) => a.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault(); show(n); lb.showModal();
+  }));
+  lb.querySelector('.lb-prev').addEventListener('click', () => show(i - 1));
+  lb.querySelector('.lb-next').addEventListener('click', () => show(i + 1));
+  lb.querySelector('.lb-close').addEventListener('click', () => lb.close());
+  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+  lb.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') show(i - 1);
+    if (e.key === 'ArrowRight') show(i + 1);
+  });
+})();
 
 // FAQ-Akkordeon
 document.querySelectorAll('.faq-q').forEach(btn => {
