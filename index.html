@@ -194,6 +194,40 @@ nav a:hover::after{width:100%}
 .ref-grid-4 .ref-body h3{font-size:1rem;margin-bottom:4px}
 .ref-grid-4 .ref-body p{font-size:.86rem}
 
+/* Projekt im Fokus */
+.fokus{margin-bottom:110px}
+.fokus-top{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-bottom:48px}
+.fokus-img{display:block;border-radius:var(--radius);overflow:hidden;cursor:zoom-in}
+.fokus-img picture{display:block;width:100%;height:100%}
+.fokus-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.fokus-img:hover img{transform:scale(1.04)}
+.fokus-img:focus-visible,.lb button:focus-visible{outline:3px solid var(--kupfer);outline-offset:3px}
+.fokus-main{aspect-ratio:4/5}
+.fokus-list{list-style:none;margin:30px 0 0;border-top:1px solid var(--linie)}
+.fokus-list li{padding:16px 0;border-bottom:1px solid var(--linie)}
+.fokus-list b{display:block;font-family:'Manrope',sans-serif;color:var(--marine)}
+.fokus-list span{font-size:.95rem;color:var(--text-soft)}
+.fokus-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.fokus-grid .fokus-img{grid-column:span 4;aspect-ratio:4/5}
+.anspruch{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center;background:var(--grau);border-radius:var(--radius);padding:56px;margin-top:20px}
+.anspruch h3{font-size:1.7rem;font-weight:800;margin-bottom:14px}
+.anspruch p{color:var(--text-soft);margin-bottom:14px}
+.anspruch ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin-top:24px}
+.anspruch li{font-family:'Manrope',sans-serif;font-weight:700;font-size:.95rem;color:var(--marine);display:flex;gap:10px}
+.anspruch li::before{content:"✓";color:var(--kupfer)}
+.anspruch-cta{background:var(--marine);border-radius:var(--radius);padding:40px 36px}
+.anspruch-cta h3{color:#fff;font-size:1.45rem}
+.anspruch-cta p{color:#BECDDD;margin-bottom:26px}
+.anspruch-cta .btn{white-space:nowrap;padding:17px 28px}
+.fokus-list li:last-child{border-bottom:none;padding-bottom:0}
+.lb{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:rgba(19,31,56,.95)}
+.lb[open]{display:flex;align-items:center;justify-content:center}
+.lb img{max-width:calc(100vw - 32px);max-height:calc(100vh - 150px);width:auto;height:auto;border-radius:12px}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:var(--marine-dark);color:#fff;font-size:1.3rem;line-height:1;cursor:pointer}
+.lb-close{top:14px;right:16px}
+.lb-prev{bottom:14px;left:calc(50% - 58px)}
+.lb-next{bottom:14px;right:calc(50% - 58px)}
+
 /* Stimmen */
 .quotes-sec{background:var(--grau)}
 .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -278,6 +312,14 @@ footer a:hover{color:var(--kupfer-hell)}
   .cards,.ref-grid,.quotes{grid-template-columns:1fr}
   .ref-grid-4{grid-template-columns:1fr 1fr;gap:14px}
   .ref-grid-4 .ref-wide{grid-column:span 2}
+  .fokus{margin-bottom:72px}
+  .fokus-top{grid-template-columns:1fr;gap:32px;margin-bottom:32px}
+  .fokus-grid{gap:14px}
+  .anspruch{grid-template-columns:minmax(0,1fr);gap:32px;padding:32px 22px 22px;margin-top:14px}
+  .anspruch-cta{padding:28px 20px}
+  .anspruch-cta .btn{padding:16px 22px}
+  .fokus-grid .fokus-img{grid-column:span 6;aspect-ratio:3/4}
+  .fokus-grid .fokus-img:first-child{grid-column:span 12;aspect-ratio:1/1}
   .blog-list{grid-template-columns:1fr}
   .blog-card{grid-template-columns:1fr}
   .blog-card picture{aspect-ratio:16/8;min-height:0}
@@ -325,8 +367,8 @@ footer a:hover{color:var(--kupfer-hell)}
       </ul>
     </nav>
     <div class="nav-cta">
-      <a class="tel-head" href="https://wa.me/4915738803691?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Beratung.">WhatsApp<small>Direkt zum Meister</small></a>
-      <a class="btn btn-primary" style="padding:13px 26px;font-size:.9rem" href="#kontakt">Erstberatung sichern</a>
+      <a class="tel-head" href="https://wa.me/4915738803691?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Beratung.">WhatsApp<small>Ihr Draht zum Meister</small></a>
+      <a class="btn btn-primary" style="padding:13px 26px;font-size:.9rem" href="#kontakt">Termin vereinbaren</a>
       <button class="burger" aria-label="Menü öffnen">☰</button>
     </div>
   </div>
@@ -462,6 +504,44 @@ footer a:hover{color:var(--kupfer-hell)}
 
 <section class="refs" id="referenzen">
   <div class="wrap">
+    <article class="fokus" id="badumbau-gold">
+      <div class="fokus-top">
+        <a class="fokus-img fokus-main reveal" href="images/projekt-badumbau-gold-waschbecken-ablauf.jpg" data-lb><picture><source srcset="images/projekt-badumbau-gold-waschbecken-ablauf.webp" type="image/webp"><img src="images/projekt-badumbau-gold-waschbecken-ablauf.jpg" alt="Steinwaschbecken mit goldfarben eingefasstem Ablauf, Wandarmatur und Hortensie in einer Vase" loading="lazy" width="900" height="1200"></picture></a>
+        <div class="fokus-text">
+          <span class="kicker reveal">Referenzprojekt · Badmodernisierung</span>
+          <h2 class="reveal">Kleiner Raum.<br>Große Wirkung.</h2>
+          <p class="lead reveal d1">Heller Stein, warme Goldtöne und ein Dusch-WC: So wird auch ein Gäste-WC zu etwas Besonderem.</p>
+          <ul class="fokus-list reveal d2">
+            <li><b>Armaturen in gebürstetem Gold</b><span>Direkt an der Wand montiert. Der Waschtisch bleibt frei.</span></li>
+            <li><b>Dusch-WC</b><span>Reinigung mit Wasser, komfortabel und hygienisch.</span></li>
+            <li><b>Stimmig bis ins Detail</b><span>Alle Accessoires sind auf den Goldton abgestimmt.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="fokus-grid">
+        <a class="fokus-img reveal" href="images/projekt-badumbau-gold-waschtisch-ablage.jpg" data-lb><picture><source srcset="images/projekt-badumbau-gold-waschtisch-ablage.webp" type="image/webp"><img src="images/projekt-badumbau-gold-waschtisch-ablage.jpg" alt="Waschtisch aus hellem Stein mit passender Ablage, Handtüchern und Boden in Terrazzo-Optik" loading="lazy" width="883" height="1200"></picture></a>
+        <a class="fokus-img reveal" href="images/projekt-badumbau-gold-wc-drueckerplatte.jpg" data-lb><picture><source srcset="images/projekt-badumbau-gold-wc-drueckerplatte.webp" type="image/webp"><img src="images/projekt-badumbau-gold-wc-drueckerplatte.jpg" alt="Wandhängendes Dusch-WC mit Drückerplatte und Papierhalter in gebürstetem Gold" loading="lazy" width="900" height="1200"></picture></a>
+        <a class="fokus-img reveal" href="images/projekt-badumbau-gold-raumblick.jpg" data-lb><picture><source srcset="images/projekt-badumbau-gold-raumblick.webp" type="image/webp"><img src="images/projekt-badumbau-gold-raumblick.jpg" alt="Blick durch die Tür auf Waschtisch, ovalen Spiegel und Kugelleuchten" loading="lazy" width="900" height="1200"></picture></a>
+      </div>
+      <div class="anspruch reveal">
+        <div>
+          <span class="kicker">Unser Anspruch</span>
+          <h3>Ein schönes Bad ist kein Zufall.</h3>
+          <p>Wir verbinden Ihre Vorstellungen mit sorgfältigem Handwerk, damit Ihr Bad Ihnen auch in vielen Jahren noch Freude macht.</p>
+          <ul>
+            <li>Individuelle Beratung</li>
+            <li>Durchdachte Planung</li>
+            <li>Hochwertige Materialien</li>
+            <li>Präzises Handwerk</li>
+          </ul>
+        </div>
+        <div class="anspruch-cta">
+          <h3>Wie könnte Ihr neues Bad aussehen?</h3>
+          <p>Wir finden die Lösung, die zu Ihrem Zuhause und Ihrem Budget passt.</p>
+          <a class="btn btn-primary" href="#kontakt">Mein Traumbad planen <span class="arr">→</span></a>
+        </div>
+      </div>
+    </article>
     <div class="sec-head">
       <div>
         <span class="kicker reveal">Kleinigkeiten</span>
@@ -688,6 +768,13 @@ footer a:hover{color:var(--kupfer-hell)}
 }
 </script>
 
+<dialog class="lb" id="lb" aria-label="Projektbild groß">
+  <img alt="">
+  <button class="lb-close" type="button" aria-label="Schließen">✕</button>
+  <button class="lb-prev" type="button" aria-label="Vorheriges Bild">‹</button>
+  <button class="lb-next" type="button" aria-label="Nächstes Bild">›</button>
+</dialog>
+
 <script>
 // Header-Zustand
 const header = document.getElementById('header');
@@ -712,6 +799,31 @@ const io = new IntersectionObserver(entries => {
 }, {threshold: .18, rootMargin: '0px 0px -40px 0px'});
 document.querySelectorAll('.reveal,.reveal-l,.reveal-r').forEach(el => io.observe(el));
 
+
+// Projektbilder groß ansehen
+(() => {
+  const links = [...document.querySelectorAll('a[data-lb]')], lb = document.getElementById('lb');
+  if (!links.length || !lb.showModal) return;
+  const img = lb.querySelector('img');
+  let i = 0;
+  const show = n => {
+    i = (n + links.length) % links.length;
+    img.src = links[i].href;
+    img.alt = links[i].querySelector('img').alt;
+  };
+  links.forEach((a, n) => a.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault(); show(n); lb.showModal();
+  }));
+  lb.querySelector('.lb-prev').addEventListener('click', () => show(i - 1));
+  lb.querySelector('.lb-next').addEventListener('click', () => show(i + 1));
+  lb.querySelector('.lb-close').addEventListener('click', () => lb.close());
+  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+  lb.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') show(i - 1);
+    if (e.key === 'ArrowRight') show(i + 1);
+  });
+})();
 
 // FAQ-Akkordeon
 document.querySelectorAll('.faq-q').forEach(btn => {
